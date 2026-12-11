@@ -14,4 +14,3 @@ SRATRL is a teacher–student reinforcement learning framework designed to impro
 
 - **Teacher–Student Policy-Compatibility Weighting (CW):** Adjusts the contribution of teacher-intervened samples according to action-level policy compatibility.
 
-- **Dual-Source Replay Learning:** Jointly utilizes teacher-intervened and student-generated experiences for policy optimization.
